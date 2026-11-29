@@ -1,0 +1,37 @@
+name: Fetch internship offers
+
+"on":
+  workflow_dispatch: {}
+  schedule:
+    - cron: "0 7 * * 1"     # chaque lundi à 7h UTC
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: France Travail
+        run: python scripts/fetch_offers_jooble.py
+        env:
+          FRANCETRAVAIL_CLIENT_ID: ${{ secrets.FRANCETRAVAIL_CLIENT_ID }}
+          FRANCETRAVAIL_CLIENT_SECRET: ${{ secrets.FRANCETRAVAIL_CLIENT_SECRET }}
+      - name: Jooble
+        run: python scripts/fetch_offers_jooble.py
+        env:
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+      - name: Commit updated offers
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in data/offers/raw_offers.json data/offers/raw_jooble.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          git commit -m "Fetch latest offers [automated]" || echo "Nothing to commit"
+          git push
