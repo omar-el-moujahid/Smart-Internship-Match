@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-11-29T17:42:20Z",
+  "thresholds": {
+    "no_response_days": 10,
+    "stale_data_days": 8,
+    "good_score": 0.4,
+    "max_extraction_error": 0.2
+  },
+  "merge_report": {
+    "generated_at": "2026-11-29T16:48:23Z",
+    "offers_per_source": {
+      "jooble": 90,
+      "indeed": 28,
+      "hellowork": 30,
+      "glassdoor": 16,
+      "linkedin": 30,
+      "bayt": 1,
+      "bdjobs": 1
+    },
+    "duplicates_removed": 12,
+    "n_merged": 184
+  },
+  "n_applications": 2,
+  "by_status": {
+    "envoyee": 2,
+    "relancee": 0,
+    "entretien": 0,
+    "refus": 0,
+    "offre": 0,
+    "sans_reponse": 0
+  },
+  "applications_per_week": {
+    "2026-S48": 2
+  },
+  "response_rate": 0.0,
+  "positive_rate": 0.0,
+  "median_response_days": null,
+  "mean_score_applied": 0.525,
+  "by_score_bucket": {
+    "fort (>= 0.5)": {
+      "applications": 1,
+      "answered": 0,
+      "positive": 0,
+      "response_rate": 0.0
+    },
+    "moyen (0.3-0.5)": {
+      "applications": 1,
+      "answered": 0,
+      "positive": 0,
+      "response_rate": 0.0
+    }
+  },
+  "pending_over_threshold": 0
+}

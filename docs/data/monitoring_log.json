@@ -1,0 +1,28 @@
+[
+  {
+    "run_at": "2026-11-29T17:42:20Z",
+    "checks": [
+      {
+        "check": "Candidatures sans réponse > 10 j",
+        "status": "OK",
+        "value": 0
+      },
+      {
+        "check": "Dernière collecte Jooble il y a <= 8 j",
+        "status": "OK",
+        "value": 0
+      },
+      {
+        "check": "Nouvelles offres avec score >= 0.4",
+        "status": "OK",
+        "value": 12
+      },
+      {
+        "check": "Offres sans compétence extraite <= 20%",
+        "status": "ALERTE",
+        "value": 0.276
+      }
+    ],
+    "n_alerts": 1
+  }
+]

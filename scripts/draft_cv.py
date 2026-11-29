@@ -13,16 +13,22 @@ MIN_COVERAGE = 0.3
 
 PROMPT_TEMPLATE = """Tu es un(e) assistant(e) de redaction. Redige UNIQUEMENT le paragraphe
 d'accroche (3-4 phrases) d'une lettre de motivation en francais, pour l'offre suivante, en
-mettant en avant UNIQUEMENT les competences du candidat qui correspondent reellement a l'offre
-(n'invente aucune competence ou experience non listee ci-dessous).
+mettant en avant UNIQUEMENT les competences du candidat qui correspondent reellement a l'offre.
 
+Candidat: etudiant ingenieur en derniere annee (ENSIM, Le Mans), PAS encore diplome,
+a la recherche d'un stage.
 Offre: {title} chez {company}
 Missions: {responsibilities}
 Competences requises correspondantes chez le candidat: {matched_skills}
 Preuves concretes du candidat: {evidence}
 
-Ne pas halluciner d'experience professionnelle non mentionnee. Style: direct, concret, pas de
-formules creuses.
+Regles strictes :
+- N'utilise QUE les faits presents dans "Preuves concretes". N'invente aucune experience,
+  aucun diplome, aucun chiffre.
+- N'ajoute AUCUNE qualite personnelle (autonomie, rigueur, travail d'equipe, passion...)
+  qui n'est pas dans les preuves.
+- Relie au moins une preuve a une mission ou au titre de l'offre.
+- Style : direct, concret, pas de formules creuses ("parfaitement", "dynamique", "passionne").
 """
 
 
