@@ -10,12 +10,13 @@ Ajouts par rapport au manuel :
   (-> KPI "santé du pipeline" : taux d'erreur d'extraction) ;
 - offres sans description : pas d'appel à l'IA, marquées empty_description=True.
 """
-import json, os, time
+import json, os, sys, time
 import requests
 
 OLLAMA_URL = "http://127.0.0.1:11434/api/generate"
 MODEL = "qwen3:8b"
 IN_PATH = "data/offers/merged_offers.json"
+SAVE_EVERY = 10   # sauvegarde toutes les 10 offres : on peut interrompre (Ctrl+C) et reprendre
 OUT_PATH = "data/offers/structured_offers.json"
 
 PROMPT_TEMPLATE = """Extract ONLY these things from this job/internship description text
@@ -63,7 +64,17 @@ def as_list(v):
     return [str(x).strip() for x in v if str(x).strip()]
 
 
+def save(structured, n_new, n_err, final=False):
+    os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
+    with open(OUT_PATH, "w", encoding="utf-8") as f:
+        json.dump({"generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                   "model": MODEL, "complete": final, "offers": structured}, f, indent=2, ensure_ascii=False)
+
+
 def main():
+    # Option : python scripts/extract_offers.py 5  -> ne traite que 5 NOUVELLES offres (test rapide)
+    limit = int(sys.argv[1]) if len(sys.argv) > 1 else None
+
     with open(IN_PATH, encoding="utf-8") as f:
         merged = json.load(f)
 
@@ -81,12 +92,15 @@ def main():
         if offer["id"] in cache:
             structured.append({**cache[offer["id"]], **base})
             continue
+        if limit is not None and n_new + n_err >= limit:
+            continue                      # mode test : on s'arrête après `limit` nouvelles offres
 
         text = (offer.get("description") or "").strip()
         fields = {"required_skills": [], "responsibilities": [], "experience_required": None,
                   "compensation_mentioned": None, "extraction_error": False,
                   "empty_description": not text, "description_length": len(text)}
         if text:
+            t0 = time.time()
             print(f"[{i}/{len(offers)}] {offer['id']} ({offer['source']}): {offer['title']}")
             try:
                 ex = call_ollama(PROMPT_TEMPLATE.format(text=text))
@@ -97,18 +111,18 @@ def main():
                     "compensation_mentioned": ex.get("compensation_mentioned"),
                 })
                 n_new += 1
+                print(f"    {time.time() - t0:.0f}s -> {fields['required_skills'][:8]}")
             except RuntimeError as e:
                 print(f"  -> extraction impossible : {e}")
                 fields["extraction_error"] = True
                 n_err += 1
         structured.append({**base, **fields})
+        if (n_new + n_err) % SAVE_EVERY == 0:
+            save(structured, n_new, n_err)          # sauvegarde intermédiaire
 
-    os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
-    with open(OUT_PATH, "w", encoding="utf-8") as f:
-        json.dump({"generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-                   "model": MODEL, "offers": structured}, f, indent=2, ensure_ascii=False)
+    save(structured, n_new, n_err, final=limit is None)
     print(f"Wrote {OUT_PATH} ({len(structured)} offres : {n_new} nouvelles, "
-          f"{len(structured) - n_new - n_err} en cache, {n_err} erreurs) -- gitignoré")
+          f"{len(structured) - n_new - n_err} en cache/ignorées, {n_err} erreurs) -- gitignoré")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-11-29T16:48:23Z",
+  "offers_per_source": {
+    "jooble": 90,
+    "indeed": 28,
+    "hellowork": 30,
+    "glassdoor": 16,
+    "linkedin": 30,
+    "bayt": 1,
+    "bdjobs": 1
+  },
+  "duplicates_removed": 12,
+  "n_merged": 184
+}
