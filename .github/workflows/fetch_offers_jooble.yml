@@ -1,4 +1,4 @@
-name: Fetch internship offers
+name: Fetch internship jooble offers
 
 "on":
   workflow_dispatch: {}
