@@ -1,0 +1,2908 @@
+{
+  "generated_at": "2026-11-29T17:23:53Z",
+  "n_offers": 87,
+  "offers": [
+    {
+      "id": "jooble_-8871991376940081296",
+      "source": "jooble",
+      "title": "Développeur IA - Stage - F/H",
+      "company": "Atos",
+      "location": "Échirolles, Isère",
+      "url": "https://fr.jooble.org/jdp/-8871991376940081296",
+      "date_posted": "2026-11-26T00:20:15.1430000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Python",
+        "PyTorch"
+      ],
+      "responsibilities": [
+        "Review state-of-the-art AI models for pathology",
+        "Research, develop and test models across medical tasks",
+        "Study the generalization limits of models in healthcare"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 275,
+      "score": 0.6,
+      "coverage": 1.0,
+      "matched": [
+        "Python",
+        "PyTorch"
+      ],
+      "gaps": [],
+      "n_skills": 2
+    },
+    {
+      "id": "jooble_-4233670011587839464",
+      "source": "jooble",
+      "title": "STAGE - Développeur JAVA full stack - F/H",
+      "company": "Thales Services Numériques Sas",
+      "location": "Grenoble",
+      "url": "https://fr.jooble.org/jdp/-4233670011587839464",
+      "date_posted": "2026-10-07T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Java",
+        "Spring Boot"
+      ],
+      "responsibilities": [
+        "Travail en équipe",
+        "Autonomie",
+        "Rigueur"
+      ],
+      "experience_required": "stage de fin d'études en informatique de 6 mois dès février 2027",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 252,
+      "score": 0.5333,
+      "coverage": 1.0,
+      "matched": [
+        "Java",
+        "Spring Boot"
+      ],
+      "gaps": [],
+      "n_skills": 2
+    },
+    {
+      "id": "jooble_-5263282345737446199",
+      "source": "jooble",
+      "title": "Développeur Python & IA F/H",
+      "company": "Bpifrance",
+      "location": "Maisons-Alfort, Val-de-Marne",
+      "url": "https://fr.jooble.org/jdp/-5263282345737446199",
+      "date_posted": "2026-11-03T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Python"
+      ],
+      "responsibilities": [
+        "automatisation des processus financiers",
+        "modélisation"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 271,
+      "score": 0.5,
+      "coverage": 1.0,
+      "matched": [
+        "Python"
+      ],
+      "gaps": [],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_4714171173004738166",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur développement PSIRT & MCS - F/H",
+      "company": "Thales Las France Sas",
+      "location": "Rungis, Val-de-Marne",
+      "url": "https://fr.jooble.org/jdp/4714171173004738166",
+      "date_posted": "2026-10-15T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Java",
+        "ViewJS",
+        "Python"
+      ],
+      "responsibilities": [
+        "développement"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 262,
+      "score": 0.45,
+      "coverage": 0.6667,
+      "matched": [
+        "Java",
+        "Python"
+      ],
+      "gaps": [
+        "ViewJS"
+      ],
+      "n_skills": 3
+    },
+    {
+      "id": "jooble_-5907095996299898742",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Développement d'Applet Secure Element - F/H",
+      "company": "Thales DIS France SAS",
+      "location": "Meudon, Hauts-de-Seine",
+      "url": "https://fr.jooble.org/jdp/-5907095996299898742",
+      "date_posted": "2026-11-04T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Java"
+      ],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 263,
+      "score": 0.4,
+      "coverage": 1.0,
+      "matched": [
+        "Java"
+      ],
+      "gaps": [],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-6313960061844015158",
+      "source": "jooble",
+      "title": "Développeur java (F/H) - stage",
+      "company": "AXA",
+      "location": "France",
+      "url": "https://fr.jooble.org/jdp/-6313960061844015158",
+      "date_posted": "2026-11-14T19:40:32.8400000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Java"
+      ],
+      "responsibilities": [
+        "intégrer une équipe qui travaille sur la gestion des services utiles pour notre CRM Saleforce"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 271,
+      "score": 0.4,
+      "coverage": 1.0,
+      "matched": [
+        "Java"
+      ],
+      "gaps": [],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-5006115577314185529",
+      "source": "jooble",
+      "title": "Développeur d'outils de pilotage Power Platform (F/H) - stage",
+      "company": "AXA",
+      "location": "Nanterre, 92000",
+      "url": "https://fr.jooble.org/jdp/-5006115577314185529",
+      "date_posted": "2026-11-26T19:40:13.9170000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Power BI"
+      ],
+      "responsibilities": [
+        "Développer d'outils de pilotage"
+      ],
+      "experience_required": "étudiant en Master 1 ou Master 2 en informatique, data, systèmes d'information ou transformation digitale",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 271,
+      "score": 0.4,
+      "coverage": 1.0,
+      "matched": [
+        "Power BI"
+      ],
+      "gaps": [],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-8543842180559553922",
+      "source": "jooble",
+      "title": "Stage Développeur Java (F/H)",
+      "company": "Groupe SII",
+      "location": "Canton de Lille-Nord",
+      "url": "https://fr.jooble.org/jdp/-8543842180559553922",
+      "date_posted": "2026-11-04T17:07:31.5330000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "JAVA"
+      ],
+      "responsibilities": [
+        "monter en compétences sur des technologies modernes",
+        "être accompagné(e) d’un tuteur bienveillant et à l’écoute",
+        "rejoindre une communauté conviviale"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 267,
+      "score": 0.4,
+      "coverage": 1.0,
+      "matched": [
+        "Java"
+      ],
+      "gaps": [],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_6596266491004868740",
+      "source": "jooble",
+      "title": "Stage de fin d'études - Développeur·se Full Stack Java /...",
+      "company": "MOBEN&ROOSTER",
+      "location": "Marseille",
+      "url": "https://fr.jooble.org/jdp/6596266491004868740",
+      "date_posted": "2026-11-24T15:17:21.3310431+00:00",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Anglais professionnel"
+      ],
+      "responsibilities": [
+        "Rejoignez l’équipe R&D de MOBEN & ROOSTER",
+        "Vous êtes en dernière année d’une formation supérieure en informatique et recherchez un stage de fin d’études",
+        "Vous avez de bonnes..."
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 275,
+      "score": 0.4,
+      "coverage": 1.0,
+      "matched": [
+        "Anglais"
+      ],
+      "gaps": [],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-1582720703965106879",
+      "source": "jooble",
+      "title": "Stage - Développeur.se Java (F/H)",
+      "company": "Crédit Agricole Technologies et Services",
+      "location": "Champagne-au-Mont-d'Or, Rhône",
+      "url": "https://fr.jooble.org/jdp/-1582720703965106879",
+      "date_posted": "2026-10-26T15:22:02.7399195+00:00",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Java"
+      ],
+      "responsibilities": [
+        "fabriquer les outils informatiques des conseillers bancaires et de nos clients du réseau bancaire"
+      ],
+      "experience_required": "no experience required",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 267,
+      "score": 0.4,
+      "coverage": 1.0,
+      "matched": [
+        "Java"
+      ],
+      "gaps": [],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_5821196332946497348",
+      "source": "jooble",
+      "title": "Technicien Informatique (h/f)",
+      "company": "Adecco - France",
+      "location": "Hautmont, Nord",
+      "url": "https://fr.jooble.org/jdp/5821196332946497348",
+      "date_posted": "2026-11-19T00:44:25.9150669+00:00",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "anglais"
+      ],
+      "responsibilities": [
+        "organisation",
+        "suivi",
+        "mise en œuvre de toute l"
+      ],
+      "experience_required": "première expérience (y compris stages)",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 263,
+      "score": 0.4,
+      "coverage": 1.0,
+      "matched": [
+        "Anglais"
+      ],
+      "gaps": [],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-4294260344944027184",
+      "source": "jooble",
+      "title": "Développeur(se) (F/H)- Stage",
+      "company": "Défi RH",
+      "location": "Toulouse",
+      "url": "https://fr.jooble.org/jdp/-4294260344944027184",
+      "date_posted": "2026-10-16T17:42:38.1130000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "anglais professionnel"
+      ],
+      "responsibilities": [
+        "évoluer dans un environnement international"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 267,
+      "score": 0.4,
+      "coverage": 1.0,
+      "matched": [
+        "Anglais"
+      ],
+      "gaps": [],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-4713117638719686369",
+      "source": "jooble",
+      "title": "Développeur junior - h/f",
+      "company": "Akanea",
+      "location": "Reims",
+      "url": "https://fr.jooble.org/jdp/-4713117638719686369",
+      "date_posted": "2026-11-23T16:05:10.9253432+00:00",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Python",
+        "Power BI",
+        "Claude Code",
+        "Copilot"
+      ],
+      "responsibilities": [
+        "développement web"
+      ],
+      "experience_required": "première expérience en développement web acquise lors d'un stage, d'une alternance ou d'un premier emploi",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 269,
+      "score": 0.36,
+      "coverage": 0.5,
+      "matched": [
+        "Python",
+        "Power BI"
+      ],
+      "gaps": [
+        "Claude Code",
+        "Copilot"
+      ],
+      "n_skills": 4
+    },
+    {
+      "id": "jooble_-7046156106223544682",
+      "source": "jooble",
+      "title": "STAGE - Data Analyst / Développeur SQL - F/H",
+      "company": "Thales Avs France Sas",
+      "location": "Châtellerault, Vienne",
+      "url": "https://fr.jooble.org/jdp/-7046156106223544682",
+      "date_posted": "2026-11-20T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "SQL",
+        "Power BI",
+        "Excel / VBA",
+        "Automatisation"
+      ],
+      "responsibilities": [
+        "Analyse de données dans un environnement industriel"
+      ],
+      "experience_required": "Bac+4/Bac+5 en Informatique, Data, Business Intelligence ou équivalent",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 262,
+      "score": 0.32,
+      "coverage": 0.5,
+      "matched": [
+        "SQL",
+        "Power BI"
+      ],
+      "gaps": [
+        "Excel / VBA",
+        "Automatisation"
+      ],
+      "n_skills": 4
+    },
+    {
+      "id": "jooble_-3703742982869717362",
+      "source": "jooble",
+      "title": "Stage - Développeur RPA UI Path H/F",
+      "company": "Amundi",
+      "location": "Paris 15e",
+      "url": "https://fr.jooble.org/jdp/-3703742982869717362",
+      "date_posted": "2026-11-14T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "UI Path",
+        "SharePoint",
+        "Python",
+        "VBA",
+        "SQL",
+        "Make",
+        "Zapier"
+      ],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 267,
+      "score": 0.225,
+      "coverage": 0.2857,
+      "matched": [
+        "Python",
+        "SQL"
+      ],
+      "gaps": [
+        "UI Path",
+        "SharePoint",
+        "VBA",
+        "Make",
+        "Zapier"
+      ],
+      "n_skills": 7
+    },
+    {
+      "id": "jooble_-9159171126235464",
+      "source": "jooble",
+      "title": "Stage Software Engineer (H/F) - Lille",
+      "company": "IPPON Technologies",
+      "location": "Lille",
+      "url": "https://fr.jooble.org/desc/-9159171126235464",
+      "date_posted": "2026-11-28T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Java",
+        "Kotlin",
+        "Spring Boot",
+        "Angular",
+        "React",
+        "Vue",
+        "tests automatisés",
+        "clean code",
+        "TDD/BDD"
+      ],
+      "responsibilities": [
+        "Familiariser avec l'environnement technique et les pratiques"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 268,
+      "score": 0.22,
+      "coverage": 0.3333,
+      "matched": [
+        "Java",
+        "Spring Boot",
+        "React"
+      ],
+      "gaps": [
+        "Kotlin",
+        "Angular",
+        "Vue",
+        "tests automatisés",
+        "clean code",
+        "TDD/BDD"
+      ],
+      "n_skills": 9
+    },
+    {
+      "id": "jooble_664008747462093796",
+      "source": "jooble",
+      "title": "Stage - Développeur(euse) IA Générative (H/F/X) - Janvier 2027",
+      "company": "Veepee",
+      "location": "Saint-Denis",
+      "url": "https://fr.jooble.org/jdp/664008747462093796",
+      "date_posted": "2026-11-28T10:15:02.5828693+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "GenAI",
+        "GPT",
+        "diffusion models",
+        "web applications",
+        "mobile applications",
+        "enterprise applications"
+      ],
+      "responsibilities": [
+        "design, build and maintain software modules that use generative AI models",
+        "integrate generative AI models into web, mobile or enterprise applications",
+        "test and validate models",
+        "contribute to technical..."
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 281,
+      "score": 0.1143,
+      "coverage": 0.1667,
+      "matched": [
+        "LLM"
+      ],
+      "gaps": [
+        "GPT",
+        "diffusion models",
+        "web applications",
+        "mobile applications",
+        "enterprise applications"
+      ],
+      "n_skills": 6
+    },
+    {
+      "id": "jooble_3875387859977194132",
+      "source": "jooble",
+      "title": "Stage IT Business Analyst - Luxembourg",
+      "company": "Groupe Cactus S.A.",
+      "location": "Bertrange, 57310",
+      "url": "https://fr.jooble.org/jdp/3875387859977194132",
+      "date_posted": "2026-11-26T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "accompagner les équipes dans l'optimisation des processus de production",
+        "mettre en œuvre de projets informatiques",
+        "analyser les données opérationnelles",
+        "travailler au contact direct des équipes métier et des services supports"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 284,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-4597651894194318631",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Développement et amélioration d'outil - F/H",
+      "company": "Thales Las France Sas",
+      "location": "Toulouse",
+      "url": "https://fr.jooble.org/jdp/-4597651894194318631",
+      "date_posted": "2026-10-20T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "script de vérification"
+      ],
+      "responsibilities": [
+        "développer un script de vérification"
+      ],
+      "experience_required": "formation de niveau Bac+4 ou Bac+5 à dominante Informatique",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 277,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "script de vérification"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_1646044726339499526",
+      "source": "jooble",
+      "title": "Stage - Développeur : API et connectivité H/F",
+      "company": "Orange SA",
+      "location": "Cesson-Sévigné, Ille-et-Vilaine",
+      "url": "https://fr.jooble.org/jdp/1646044726339499526",
+      "date_posted": "2026-11-16T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "outils"
+      ],
+      "responsibilities": [
+        "collaborer avec des experts techniques pour analyser les données",
+        "mettre en place les outils nécessaires"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 263,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "outils"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_2481302077477864658",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Développement et amélioration d'outil - F/H",
+      "company": "THALES",
+      "location": "Toulouse",
+      "url": "https://fr.jooble.org/jdp/2481302077477864658",
+      "date_posted": "2026-10-21T00:26:56.4026913+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "script de vérification"
+      ],
+      "responsibilities": [
+        "développer un script de vérification"
+      ],
+      "experience_required": "formation de niveau Bac+4 ou Bac+5 à dominante Informatique",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 277,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "script de vérification"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_1562991044941146046",
+      "source": "jooble",
+      "title": "Développeuse / Développeur mobile - Stage",
+      "company": "Capgemini",
+      "location": "Hauts-de-Seine (92)",
+      "url": "https://fr.jooble.org/jdp/1562991044941146046",
+      "date_posted": "2026-11-18T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "Participant actuellement à l'un de nos forums."
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 275,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_6804366522642640777",
+      "source": "jooble",
+      "title": "Développeur en intelligence artificielle H/F",
+      "company": "Aubert",
+      "location": "Cernay, Haut-Rhin",
+      "url": "https://fr.jooble.org/jdp/6804366522642640777",
+      "date_posted": "2026-10-06T20:09:13.3400000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "Participez au déploiement de l’IA dans nos métiers",
+        "Contribuez à la modernisation de ses outils et de ses méthodes de travail"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 268,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_1419742013452616164",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Fullstack Mobile & Réseau - F/H",
+      "company": "Thales DIS France SAS",
+      "location": "Meudon, Hauts-de-Seine",
+      "url": "https://fr.jooble.org/jdp/1419742013452616164",
+      "date_posted": "2026-11-04T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "développement mobile"
+      ],
+      "responsibilities": [
+        "développement mobile"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 264,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "développement mobile"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_5736667491709394452",
+      "source": "jooble",
+      "title": "Stage - Développeur/se Java - BL Région - Montpellier",
+      "company": "Sopra Steria",
+      "location": "Montpellier",
+      "url": "https://fr.jooble.org/jdp/5736667491709394452",
+      "date_posted": "2026-11-09T13:38:43.6649647+00:00",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "compétences techniques"
+      ],
+      "responsibilities": [
+        "Acquérir des compétences techniques avec nos experts"
+      ],
+      "experience_required": "Étudiant/e en école d'Ingénieurs, Master informatique ou formation équivalente",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 275,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "compétences techniques"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_4202404612078696559",
+      "source": "jooble",
+      "title": "Développeuse / Développeur Java - Stage",
+      "company": "Capgemini",
+      "location": "Finistère (29)",
+      "url": "https://fr.jooble.org/jdp/4202404612078696559",
+      "date_posted": "2026-11-04T08:38:17.7630000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "Participant actuellement à l'un de nos forums"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 275,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-3689986712882933286",
+      "source": "jooble",
+      "title": "Développeur UX",
+      "company": "Univers de Laure",
+      "location": "Troyes, Aube",
+      "url": "https://fr.jooble.org/desc/-3689986712882933286",
+      "date_posted": "2026-11-28T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "tests unitaires",
+        "intégration"
+      ],
+      "responsibilities": [
+        "Assistance lors des phases de tests unitaires et d’intégration afin de garantir la qualité et la performance des interfaces",
+        "Participer à un projet de développement"
+      ],
+      "experience_required": "Stage d’1 mois non rémunéré",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 281,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "tests unitaires",
+        "intégration"
+      ],
+      "n_skills": 2
+    },
+    {
+      "id": "jooble_6584532575538915054",
+      "source": "jooble",
+      "title": "Stagiaire Développeur ERP Microsoft Dynamics 365 F&O",
+      "company": "Avanade France SAS Company",
+      "location": "Lyon",
+      "url": "https://fr.jooble.org/jdp/6584532575538915054",
+      "date_posted": "2026-11-11T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Microsoft Dynamics"
+      ],
+      "responsibilities": [
+        "découvrir progressivement l’ensemble du métier de développeur ERP",
+        "devenir autonome sur l’écosystème Microsoft Dynamics"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 276,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Microsoft Dynamics"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_5078068555179717199",
+      "source": "jooble",
+      "title": "Stage Développeur(euse)",
+      "company": "Readergame",
+      "location": "Lyon",
+      "url": "https://fr.jooble.org/jdp/5078068555179717199",
+      "date_posted": "2026-09-14T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "full stack",
+        "graphisme",
+        "IA"
+      ],
+      "responsibilities": [
+        "seconder le directeur éditorial associé, également CEO"
+      ],
+      "experience_required": "enrolled in a Master's program",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 273,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "full stack",
+        "graphisme",
+        "IA"
+      ],
+      "n_skills": 3
+    },
+    {
+      "id": "jooble_-3164340411370592881",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Développement de code par IA - F/H",
+      "company": "Thales Services Numériques Sas",
+      "location": "Toulouse",
+      "url": "https://fr.jooble.org/jdp/-3164340411370592881",
+      "date_posted": "2026-10-12T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "IA"
+      ],
+      "responsibilities": [
+        "analyser automatiquement un code source complet via IA"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 272,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "IA"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_4801446580617551997",
+      "source": "jooble",
+      "title": "STAGE - Développeur/euse Full Stack - Java /Angular F/H",
+      "company": "EDF",
+      "location": "Aude (11)",
+      "url": "https://fr.jooble.org/jdp/4801446580617551997",
+      "date_posted": "2026-07-03T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "développement de fonctionnalités"
+      ],
+      "responsibilities": [
+        "Développer des fonctionnalités indispensables à..."
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 264,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "développement de fonctionnalités"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_230529856794786167",
+      "source": "jooble",
+      "title": "Stage - Développeur Logiciel Embarqué (H/F)",
+      "company": "SOMFY Group",
+      "location": "Cluses, Haute-Savoie",
+      "url": "https://fr.jooble.org/jdp/230529856794786167",
+      "date_posted": "2026-11-02T16:45:30.3855594+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "développement logiciel",
+        "systèmes embarqués",
+        "informatique industrielle",
+        "programmation C/C++"
+      ],
+      "responsibilities": [
+        "...",
+        "...supplémentaires"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 261,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "développement logiciel",
+        "systèmes embarqués",
+        "informatique industrielle",
+        "programmation C/C++"
+      ],
+      "n_skills": 4
+    },
+    {
+      "id": "jooble_-8638158692692051480",
+      "source": "jooble",
+      "title": "Développeuse / Développeur Cloud - Stage",
+      "company": "Capgemini",
+      "location": "Hauts-de-Seine (92)",
+      "url": "https://fr.jooble.org/jdp/-8638158692692051480",
+      "date_posted": "2026-10-23T08:38:16.7730000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "Participant actuellement à l'un de nos forums"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 275,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-2570594708252726723",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur développement FPGA (MPSoC) - F/H",
+      "company": "Thales SIX GTS France S.A.S.",
+      "location": "Laval, Mayenne",
+      "url": "https://fr.jooble.org/jdp/-2570594708252726723",
+      "date_posted": "2026-10-14T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "FPGA",
+        "systèmes embarqués",
+        "SDR",
+        "libIIO"
+      ],
+      "responsibilities": [
+        "Implémentez les mécanismes de pilotage SDR via Ethernet avec libIIO",
+        "Contribuez à la validation de la solution développée"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 269,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "FPGA",
+        "systèmes embarqués",
+        "SDR",
+        "libIIO"
+      ],
+      "n_skills": 4
+    },
+    {
+      "id": "jooble_2612644389962779510",
+      "source": "jooble",
+      "title": "Stage - Technicien - Développeur Web - (H/F)",
+      "company": "Thales Alenia Space France Sas",
+      "location": "Cannes, Alpes-Maritimes",
+      "url": "https://fr.jooble.org/jdp/2612644389962779510",
+      "date_posted": "2026-11-02T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "développement web"
+      ],
+      "responsibilities": [
+        "organiser autour de jalons à tenir",
+        "Votre priorité est..."
+      ],
+      "experience_required": "BAC+3",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 255,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "développement web"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-1669567948192049429",
+      "source": "jooble",
+      "title": "CS27 Bac+5 - Stage Ingénieur développement SW IHM (H/F)",
+      "company": "AMPERE SOFTWARE TECHNOLOGY",
+      "location": "Toulouse",
+      "url": "https://fr.jooble.org/jdp/-1669567948192049429",
+      "date_posted": "2026-09-22T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "plateformes",
+        "exigences de performance élevées",
+        "moteur d'animations léger"
+      ],
+      "responsibilities": [
+        "concevoir et développer un moteur d'animations léger et..."
+      ],
+      "experience_required": "en dernière année d'école d'ingénieur ou Master 2 en informatique, logiciel embarqué ou équivalent",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 278,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "plateformes",
+        "exigences de performance élevées",
+        "moteur d'animations léger"
+      ],
+      "n_skills": 3
+    },
+    {
+      "id": "jooble_-5726846654920221300",
+      "source": "jooble",
+      "title": "Stage Développeur Unity application smartphone",
+      "company": "Université de Bordeaux",
+      "location": "Bordeaux",
+      "url": "https://fr.jooble.org/jdp/-5726846654920221300",
+      "date_posted": "2026-09-21T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 67,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-4715517348942824308",
+      "source": "jooble",
+      "title": "Stage - Développeur/se Java - Biot",
+      "company": "Sopra Steria",
+      "location": "Alpes-Maritimes (06)",
+      "url": "https://fr.jooble.org/jdp/-4715517348942824308",
+      "date_posted": "2026-11-24T22:38:17.4787596+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "maintenance corrective",
+        "maintenance évolutive",
+        "conduite de projets de développement"
+      ],
+      "responsibilities": [
+        "maintenance corrective et évolutive du système d'information",
+        "conduite de projets de développement"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 264,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "maintenance corrective",
+        "maintenance évolutive",
+        "conduite de projets de développement"
+      ],
+      "n_skills": 3
+    },
+    {
+      "id": "jooble_-5568547589875586183",
+      "source": "jooble",
+      "title": "Stage - Ingénieur(e) DevOps - Toulon",
+      "company": "Sopra Steria",
+      "location": "Var (83)",
+      "url": "https://fr.jooble.org/jdp/-5568547589875586183",
+      "date_posted": "2026-11-24T22:38:17.7892428+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "Intervenir sur un projet informatique à forts enjeux pour un acteur majeur du domaine naval",
+        "Travailler au sein d'un équipe de développement et de déploiement",
+        "Être accueilli/e dans les locaux Sopra Steria"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 274,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-4348774503705771515",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Développement Logiciel - F/H",
+      "company": "Thales Avs France Sas",
+      "location": "Châtellerault, Vienne",
+      "url": "https://fr.jooble.org/jdp/-4348774503705771515",
+      "date_posted": "2026-11-17T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "NodeJS"
+      ],
+      "responsibilities": [
+        "développement web moderne"
+      ],
+      "experience_required": "formation Bac+4 ou Bac+5 en école d'ingénieur ou formation équivalente à dominante informatique",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 275,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "NodeJS"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-5751067230453811293",
+      "source": "jooble",
+      "title": "Stage - Développeur fullstack H/F",
+      "company": "Orange SA",
+      "location": "Cesson-Sévigné, Ille-et-Vilaine",
+      "url": "https://fr.jooble.org/jdp/-5751067230453811293",
+      "date_posted": "2026-11-17T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "programmation"
+      ],
+      "responsibilities": [
+        "développement assisté par l’IA",
+        "développement d'un projet",
+        "travail sur un système distribué"
+      ],
+      "experience_required": "Bac+4/5",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 262,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "programmation"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-5144495265779937597",
+      "source": "jooble",
+      "title": "Stage - Développeur(se) Full Stack Java - Aeroline - Toulouse",
+      "company": "Sopra Steria",
+      "location": "Haute-Garonne (31)",
+      "url": "https://fr.jooble.org/jdp/-5144495265779937597",
+      "date_posted": "2026-11-24T22:38:18.0396459+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "DevOps"
+      ],
+      "responsibilities": [
+        "Participer au point d’équipe quotidien",
+        "Comprendre le cycle de développement d'une application",
+        "Comprendre les enjeux d'un projet et respecter ses engagements"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 261,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "DevOps"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_4394117051255139607",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur logiciel 3D appliqué au contrôle aérien - F/H",
+      "company": "Thales Las France Sas",
+      "location": "Toulouse",
+      "url": "https://fr.jooble.org/jdp/4394117051255139607",
+      "date_posted": "2026-10-26T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "informatique",
+        "génie logiciel"
+      ],
+      "responsibilities": [
+        "conduire un mini-projet de bout en bout",
+        "analyse des trajectoires aériennes"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 263,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique",
+        "génie logiciel"
+      ],
+      "n_skills": 2
+    },
+    {
+      "id": "jooble_1807652493987281556",
+      "source": "jooble",
+      "title": "Stage Informatique : Optimisation du temps de calcul de simulateurs de systèmes embarqués F/H",
+      "company": "MBDA France",
+      "location": "Le Plessis-Robinson, Hauts-de-Seine",
+      "url": "https://fr.jooble.org/jdp/1807652493987281556",
+      "date_posted": "2026-09-26T03:26:49.8570000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "HPC",
+        "OpenCL",
+        "CUDA",
+        "MPI"
+      ],
+      "responsibilities": [
+        "Appliquer des techniques de HPC (OpenCL, CUDA, MPI, ...)",
+        "Travailler sur des systèmes d'autoprotection embarqués au sein des aéronefs"
+      ],
+      "experience_required": "d'un cycle Ingénieur ou équivalent avec une spécialisation en Informatique",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 283,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "HPC",
+        "OpenCL",
+        "CUDA",
+        "MPI"
+      ],
+      "n_skills": 4
+    },
+    {
+      "id": "jooble_-8341779576866169030",
+      "source": "jooble",
+      "title": "Stagiaire Développeur Symfony H/F",
+      "company": "IDDEA",
+      "location": "Orléans",
+      "url": "https://fr.jooble.org/jdp/-8341779576866169030",
+      "date_posted": "2026-11-12T12:46:40.9963642+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "développement web"
+      ],
+      "responsibilities": [
+        "renforcer l’équipe dans le cadre de l’évolution de l’outil interne ATLAS",
+        "travailler en équipe sous la responsabilité du responsable de la Cellule d’Intelligence Numérique"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 273,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "développement web"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_9047185633972829679",
+      "source": "jooble",
+      "title": "Stage - Développeur : conception d’un orchestrateur multiprotocolaire H/F",
+      "company": "Orange SA",
+      "location": "Cesson-Sévigné, Ille-et-Vilaine",
+      "url": "https://fr.jooble.org/jdp/9047185633972829679",
+      "date_posted": "2026-11-16T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "IoT"
+      ],
+      "responsibilities": [
+        "Conception & implémentation d'un orchestrateur multiprotocolaire durci",
+        "Conception d'une brique logicielle autonome chargée de faire le lien entre différents systèmes orienté sûreté"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 271,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "IoT"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-6077725356604726028",
+      "source": "jooble",
+      "title": "Stage Technicien.ne informatique F/H",
+      "company": "CAILabs",
+      "location": "Rennes",
+      "url": "https://fr.jooble.org/jdp/-6077725356604726028",
+      "date_posted": "2026-10-28T17:25:21.7091815+00:00",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "Travailler au sein de l'équipe IT",
+        "Travailler sous la responsabilité de Mattéo Chapellier, Technicien informatique",
+        "Découvrir l’organisation de l’équipe informatique",
+        "Participer au bon déroulement des missions de"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 261,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_1344371964857081707",
+      "source": "jooble",
+      "title": "Stage - Concepteur logiciel embarqué Guerre des mines (H/F)",
+      "company": "Naval Group",
+      "location": "Ollioules, Var",
+      "url": "https://fr.jooble.org/jdp/1344371964857081707",
+      "date_posted": "2026-11-29T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "développer un système de mission dans le domaine de la guerre des mines"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 276,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-5032666738510099280",
+      "source": "jooble",
+      "title": "YTD - Stage PFE Développeur Software F/H",
+      "company": "VINCI",
+      "location": "Genas, Rhône",
+      "url": "https://fr.jooble.org/jdp/-5032666738510099280",
+      "date_posted": "2026-11-25T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "réseaux de télécommunications",
+        "informatique",
+        "sciences du numérique"
+      ],
+      "responsibilities": [
+        "développer les réseaux de demain",
+        "travailler au cœur du développement des infrastructures"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 266,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "réseaux de télécommunications",
+        "informatique",
+        "sciences du numérique"
+      ],
+      "n_skills": 3
+    },
+    {
+      "id": "jooble_-3353897123351028387",
+      "source": "jooble",
+      "title": "STAGE - Développeur d'outils d'analyse de logs - F/H",
+      "company": "Thales SIX GTS France S.A.S.",
+      "location": "Cholet, Maine-et-Loire",
+      "url": "https://fr.jooble.org/jdp/-3353897123351028387",
+      "date_posted": "2026-11-06T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "informatique"
+      ],
+      "responsibilities": [
+        "mettre vos compétences en informatique au service de l'automatisation et de l'analyse de données"
+      ],
+      "experience_required": "Bac+3 à Bac+4",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 264,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_1539959274527374161",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Développement Logiciel - F/H",
+      "company": "THALES",
+      "location": "Châtellerault, Vienne",
+      "url": "https://fr.jooble.org/jdp/1539959274527374161",
+      "date_posted": "2026-11-18T01:26:53.1274934+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "NodeJS"
+      ],
+      "responsibilities": [
+        "développement web moderne"
+      ],
+      "experience_required": "en formation Bac+4 ou Bac+5 en école d'ingénieur ou formation équivalente à dominante informatique",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 279,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "NodeJS"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-8740116172444364915",
+      "source": "jooble",
+      "title": "Développeur IA (H-F) - Stage - Tremblay en France",
+      "company": "MP ASCENSEURS",
+      "location": "Tremblay-en-France, Seine-Saint-Denis",
+      "url": "https://fr.jooble.org/jdp/-8740116172444364915",
+      "date_posted": "2026-11-25T02:28:38.1775390+00:00",
+      "contract_type": "Stage, Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "IA"
+      ],
+      "responsibilities": [
+        "digitaliser les opérations commerciales"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 261,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "IA"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_7160765688600782236",
+      "source": "jooble",
+      "title": "Stage - Support informatique industrielle (H/F)",
+      "company": "SCHMIDT GROUPE",
+      "location": "Sélestat, Bas-Rhin",
+      "url": "https://fr.jooble.org/jdp/7160765688600782236",
+      "date_posted": "2026-11-24T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "suivi du stock de matériel"
+      ],
+      "responsibilities": [
+        "participerez au suivi du stock de matériel"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 267,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "suivi du stock de matériel"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-7961909091089886792",
+      "source": "jooble",
+      "title": "Stage - Développeur(se) JAVA - Transport - Nantes",
+      "company": "Sopra Steria",
+      "location": "Nantes",
+      "url": "https://fr.jooble.org/jdp/-7961909091089886792",
+      "date_posted": "2026-11-20T07:21:58.7721998+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "participez à l’amélioration continue du projet"
+      ],
+      "experience_required": "études dans le cadre de votre école d’ingénieurs, d’un Master 2 en informatique ou d’une formation équivalente",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 262,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-966321606345439915",
+      "source": "jooble",
+      "title": "Stage - Software Engineer Backend F/H",
+      "company": "Betclic Group",
+      "location": "Bordeaux",
+      "url": "https://fr.jooble.org/jdp/-966321606345439915",
+      "date_posted": "2026-11-01T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 270,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_5821773102559332743",
+      "source": "jooble",
+      "title": "Développeur full stack (F/H) - stage",
+      "company": "AXA",
+      "location": "France",
+      "url": "https://fr.jooble.org/jdp/5821773102559332743",
+      "date_posted": "2026-11-13T19:40:55.0430000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "full stack"
+      ],
+      "responsibilities": [
+        "rejoindre une squad au sein du périmètre d'AXA Santé Collectives en tant que Software Engineer spécialisé dans les technologies"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 271,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "full stack"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-610169050960867977",
+      "source": "jooble",
+      "title": "Développeur IA Python / JavaScript",
+      "company": "SG",
+      "location": "Lille",
+      "url": "https://fr.jooble.org/jdp/-610169050960867977",
+      "date_posted": "2026-11-20T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "accompagnement et des outils pour mener à bien vos missions"
+      ],
+      "experience_required": "étudiant en Bac+2/3",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 273,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_5706755908819366110",
+      "source": "jooble",
+      "title": "STAGE - Ingénieure / Ingénieur informatique",
+      "company": "ArianeGroup",
+      "location": "Vernon, Eure",
+      "url": "https://fr.jooble.org/jdp/5706755908819366110",
+      "date_posted": "2026-11-25T01:26:54.9025830+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "participer aux activités de métrologie"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 270,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_6945110708335038053",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Développement, Intégration et Validation de services de dynamique du vol spatial - F/H",
+      "company": "Thales Services Numériques Sas",
+      "location": "Toulouse",
+      "url": "https://fr.jooble.org/jdp/6945110708335038053",
+      "date_posted": "2026-10-20T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "Participer à l’évolution future du FDS"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 271,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-2556269404980886462",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Logiciel Avionique - Cloud Native & Systèmes Embarqués - H/F",
+      "company": "Thales Dms France Sas",
+      "location": "Bordeaux",
+      "url": "https://fr.jooble.org/jdp/-2556269404980886462",
+      "date_posted": "2026-11-13T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Infrastructures"
+      ],
+      "responsibilities": [
+        "Propulser les technologies informatiques de demain dans les chasseurs et les drones du futur"
+      ],
+      "experience_required": "de niveau BAC+5 en informatique et logiciel",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 268,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Infrastructures"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_5151836506902688207",
+      "source": "jooble",
+      "title": "Développeuse / Développeur Fullstack - Stage",
+      "company": "Capgemini",
+      "location": "Gironde (33)",
+      "url": "https://fr.jooble.org/jdp/5151836506902688207",
+      "date_posted": "2026-11-17T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "Participant actuellement à l'un de nos forums."
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 275,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-6321854860658283576",
+      "source": "jooble",
+      "title": "Stage - Développeur(se) Java/J2EE - Justice & Réinsertion - Nantes",
+      "company": "Sopra Steria",
+      "location": "Nantes",
+      "url": "https://fr.jooble.org/jdp/-6321854860658283576",
+      "date_posted": "2026-11-09T15:47:23.8170000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "acquérir une expérience sur un projet"
+      ],
+      "experience_required": "d’un Master 2 en informatique ou d’une formation équivalente",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 261,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-5324739882643136425",
+      "source": "jooble",
+      "title": "STAGE - Chef de projet déploiement application Power apps F/H",
+      "company": "EDF",
+      "location": "Isère (38)",
+      "url": "https://fr.jooble.org/jdp/-5324739882643136425",
+      "date_posted": "2026-10-08T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Power apps"
+      ],
+      "responsibilities": [
+        "analyse de risque du projet",
+        "planning",
+        "développement informatique",
+        "piloterez le démarrage et le déploiement de cet outil",
+        "tuyauteries de vapeur sous pression de la Centrale"
+      ],
+      "experience_required": "Vous êtes en 2ème",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 273,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Power apps"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_7541705640803783142",
+      "source": "jooble",
+      "title": "Stage Développeur Unreal Engine VR",
+      "company": "Delusion",
+      "location": "Cergy, Val-d'Oise",
+      "url": "https://fr.jooble.org/jdp/7541705640803783142",
+      "date_posted": "2026-10-22T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 169,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-6410391603460006711",
+      "source": "jooble",
+      "title": "STAGE - Ingénieure / Ingénieur en Informatique et Data appliqué à la Maintenance Prédictive",
+      "company": "ArianeGroup",
+      "location": "Saint-Médard-en-Jalles, Gironde",
+      "url": "https://fr.jooble.org/jdp/-6410391603460006711",
+      "date_posted": "2026-11-25T01:26:54.9671544+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "informatique",
+        "data"
+      ],
+      "responsibilities": [
+        "travailler sur des sujets liés à la maintenance prédictive dans l'industrie"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 271,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique",
+        "data"
+      ],
+      "n_skills": 2
+    },
+    {
+      "id": "jooble_-7948343033534029804",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Développement d’algorithmes de calcul quantique pour applications spatiales - F/H",
+      "company": "Thales Alenia Space France Sas",
+      "location": "Toulouse",
+      "url": "https://fr.jooble.org/jdp/-7948343033534029804",
+      "date_posted": "2026-11-27T22:45:07.0570000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "mathématiques appliquées",
+        "informatique",
+        "physique",
+        "data science",
+        "ingénierie quantique"
+      ],
+      "responsibilities": [
+        "applications spatiales"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 263,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "mathématiques appliquées",
+        "informatique",
+        "physique",
+        "data science",
+        "ingénierie quantique"
+      ],
+      "n_skills": 5
+    },
+    {
+      "id": "jooble_2087249080354701197",
+      "source": "jooble",
+      "title": "stage en développement informatique",
+      "company": "Pole d'equilibre territorial et rural du Pays de Bray PETR))",
+      "location": "Neufchâtel-en-Bray, Seine-Maritime",
+      "url": "https://fr.jooble.org/jdp/2087249080354701197",
+      "date_posted": "2026-10-15T19:08:54.8270000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 134,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_1831196673916900787",
+      "source": "jooble",
+      "title": "Développeur / Devops Cloud",
+      "company": "SG",
+      "location": "La Défense",
+      "url": "https://fr.jooble.org/jdp/1831196673916900787",
+      "date_posted": "2026-11-26T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "informatique",
+        "intelligence artificielle",
+        "cloud"
+      ],
+      "responsibilities": [
+        "développer des fonctionnalités à partir des retours utilisateurs",
+        "travailler sur des projets internationaux"
+      ],
+      "experience_required": "enrolled in a Master's program",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 271,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique",
+        "intelligence artificielle",
+        "cloud"
+      ],
+      "n_skills": 3
+    },
+    {
+      "id": "jooble_-5750614241348906828",
+      "source": "jooble",
+      "title": "TECHNICIEN INFORMATIQUE (H/F)",
+      "company": "Start People",
+      "location": "Maubeuge, Nord",
+      "url": "https://fr.jooble.org/jdp/-5750614241348906828",
+      "date_posted": "2026-11-26T15:57:13.8897781+00:00",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "infrastructure serveurs"
+      ],
+      "responsibilities": [
+        "Développer et protéger l’infrastructure serveurs"
+      ],
+      "experience_required": "Vous justifiez d'une première expérience (y compris stages)",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 266,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "infrastructure serveurs"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_-1329524468009912979",
+      "source": "jooble",
+      "title": "Stagiaire IT & Digitalisation (H/F)",
+      "company": null,
+      "location": "Poissy, Yvelines",
+      "url": "https://fr.jooble.org/jdp/-1329524468009912979",
+      "date_posted": "2026-11-09T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "Bac+2 minimum",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 201,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_1793964398849332651",
+      "source": "jooble",
+      "title": "Stage - Développeur FullStack H/F",
+      "company": "Atos",
+      "location": "Gironde (33)",
+      "url": "https://fr.jooble.org/jdp/1793964398849332651",
+      "date_posted": "2026-11-27T06:38:16.6723503+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "Participant actuellement à l'un de nos forums."
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 270,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-7873822327451047334",
+      "source": "jooble",
+      "title": "Stage - Développeur/se .NET - BL Région - Aix-en-Provence",
+      "company": "Sopra Steria",
+      "location": "Bouches-du-Rhône (13)",
+      "url": "https://fr.jooble.org/jdp/-7873822327451047334",
+      "date_posted": "2026-11-24T22:38:17.5843580+00:00",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "Intervenir dans toutes les phases de la gestion de projet : du recueil du besoin à la livraison finale"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 274,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_4760114415799624313",
+      "source": "jooble",
+      "title": "CS27 - Stage - Bac+5 - Développeur logiciel android full-stack - H/F",
+      "company": "AMPERE SOFTWARE TECHNOLOGY",
+      "location": "Toulouse",
+      "url": "https://fr.jooble.org/jdp/4760114415799624313",
+      "date_posted": "2026-09-15T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "Réalisez votre stage au sein de Renault Group",
+        "Transformez vos connaissances en compétences sur des projets concrets"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 264,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-8481484010211838391",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur DevOps - Kubernetes - H/F",
+      "company": "Naval Group",
+      "location": "Ollioules, Var",
+      "url": "https://fr.jooble.org/jdp/-8481484010211838391",
+      "date_posted": "2026-11-18T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "conception",
+        "développement",
+        "intégration",
+        "systèmes informatiques",
+        "haute technologie"
+      ],
+      "responsibilities": [
+        "conception, de développement et d’intégration à bord de systèmes informatiques de haute technologie équipant les navires de la Marine"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": "Une gratification est prévue selon le niveau et le diplôme",
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 265,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "conception",
+        "développement",
+        "intégration",
+        "systèmes informatiques",
+        "haute technologie"
+      ],
+      "n_skills": 5
+    },
+    {
+      "id": "jooble_3345848861698902637",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Intégration & Automatisation de Tests Réseaux 4G/5G - F/H",
+      "company": "Thales SIX GTS France S.A.S.",
+      "location": "Gennevilliers, Hauts-de-Seine",
+      "url": "https://fr.jooble.org/jdp/3345848861698902637",
+      "date_posted": "2026-10-27T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "4G",
+        "5G",
+        "automatisation des tests",
+        "validation des tests"
+      ],
+      "responsibilities": [
+        "contribuer à la validation et à l’automatisation des tests de nos solutions de réseaux privés 4G/5G",
+        "garantir la robustesse des solutions"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 281,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "4G",
+        "5G",
+        "automatisation des tests",
+        "validation des tests"
+      ],
+      "n_skills": 4
+    },
+    {
+      "id": "jooble_1365730906301357802",
+      "source": "jooble",
+      "title": "Développeur Odoo H/F - Lille",
+      "company": "Smile Group",
+      "location": "Lille",
+      "url": "https://fr.jooble.org/jdp/1365730906301357802",
+      "date_posted": "2026-10-29T07:16:06.5124433+00:00",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "développement informatique"
+      ],
+      "responsibilities": [
+        "documentation afin de mieux comprendre les besoins",
+        "être accompagné(e) par un manager technique",
+        "justifier d’une expérience en projet d’école ou lors d’"
+      ],
+      "experience_required": "cycle universitaire, avec une spécialisation en développement informatique",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 274,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "développement informatique"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_2977521273718966030",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Développement Bas Niveau et Optimisation des Performances Réseau - F/H",
+      "company": "Thales Dms France Sas",
+      "location": "Bordeaux",
+      "url": "https://fr.jooble.org/jdp/2977521273718966030",
+      "date_posted": "2026-10-19T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "langage C",
+        "Systèmes d'exploitation"
+      ],
+      "responsibilities": [],
+      "experience_required": "en dernière année d'une formation Bac+5 en école d'ingénieur ou équivalent avec une spécialisation en informatique , électronique",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 266,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "langage C",
+        "Systèmes d'exploitation"
+      ],
+      "n_skills": 2
+    },
+    {
+      "id": "jooble_5293749622873435560",
+      "source": "jooble",
+      "title": "Développeuse / Développeur IA - Stage",
+      "company": "Capgemini",
+      "location": "Gironde (33)",
+      "url": "https://fr.jooble.org/jdp/5293749622873435560",
+      "date_posted": "2026-11-12T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "explorer les opportunités offertes par l’IA générative",
+        "créer des applications",
+        "créer des assistants",
+        "créer des agents intelligents"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 261,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_-5538043669622235836",
+      "source": "jooble",
+      "title": "Stage 6 mois - Ingénieur.e logiciel développement de solution de monitoring et d'observabilité (F/H)",
+      "company": "Alstom",
+      "location": "Villeurbanne",
+      "url": "https://fr.jooble.org/jdp/-5538043669622235836",
+      "date_posted": "2026-11-05T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "informatique",
+        "logiciel",
+        "systèmes embarqués"
+      ],
+      "responsibilities": [
+        "maintenance",
+        "systèmes intégrés",
+        "mission"
+      ],
+      "experience_required": "Formation Bac+4/Bac+5",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 268,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique",
+        "logiciel",
+        "systèmes embarqués"
+      ],
+      "n_skills": 3
+    },
+    {
+      "id": "jooble_-8143543755336341340",
+      "source": "jooble",
+      "title": "Stage 6 mois - Ingénieur.e développement Python (F/H)",
+      "company": "Alstom",
+      "location": "Villeurbanne",
+      "url": "https://fr.jooble.org/jdp/-8143543755336341340",
+      "date_posted": "2026-11-29T14:26:38.7193266+00:00",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "informatique industrielle",
+        "systèmes embarqués",
+        "électronique"
+      ],
+      "responsibilities": [
+        "services de maintenance et systèmes intégrés",
+        "Plus qu'un stage : une transformation technologique"
+      ],
+      "experience_required": "dernière année d'école d'ingénieurs ou un Master 2 spécialisé",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 259,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique industrielle",
+        "systèmes embarqués",
+        "électronique"
+      ],
+      "n_skills": 3
+    },
+    {
+      "id": "jooble_-6927881956924452712",
+      "source": "jooble",
+      "title": "STAGE - Ingénieur Logiciel Embarqué - Générateur de code / Interface - F/H",
+      "company": "Thales Las France Sas",
+      "location": "Élancourt, Yvelines",
+      "url": "https://fr.jooble.org/jdp/-6927881956924452712",
+      "date_posted": "2026-10-21T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "informatique"
+      ],
+      "responsibilities": [
+        "concevoir et développer un générateur de code automatique"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 256,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique"
+      ],
+      "n_skills": 1
+    },
+    {
+      "id": "jooble_6812993235087825220",
+      "source": "jooble",
+      "title": "Stage - expertise / recherche dans le domaine de la sécurité des réseaux it F/H",
+      "company": "Enedis",
+      "location": "Lyon",
+      "url": "https://fr.jooble.org/jdp/6812993235087825220",
+      "date_posted": "2026-11-25T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Web Application Firewall",
+        "équilibrage"
+      ],
+      "responsibilities": [
+        "Contribuer au développement et à la mise en place de solutions de sécurité appelés Web Application Firewall",
+        "Contribuer au développement et à la mise en place de solutions d'équilibrage"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 264,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Web Application Firewall",
+        "équilibrage"
+      ],
+      "n_skills": 2
+    },
+    {
+      "id": "jooble_5350040008377362567",
+      "source": "jooble",
+      "title": "STAGE - Développeur fullStack - Logiciel de gammes industrielles - F/H",
+      "company": "Thales SIX GTS France S.A.S.",
+      "location": "Cholet, Maine-et-Loire",
+      "url": "https://fr.jooble.org/jdp/5350040008377362567",
+      "date_posted": "2026-10-26T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "informatique",
+        "génie logiciel"
+      ],
+      "responsibilities": [
+        "collaborateurs et appelée à évoluer vers un usage multi-site",
+        "accompagner l’audit",
+        "la sécurisation et l’",
+        "déploiement en environnement industriel"
+      ],
+      "experience_required": "Vous préparez un Bac+5 en informatique ou génie logiciel et recherchez un stage de 6 mois et avez",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 272,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique",
+        "génie logiciel"
+      ],
+      "n_skills": 2
+    },
+    {
+      "id": "jooble_4363170677275672200",
+      "source": "jooble",
+      "title": "Stage - IT Industriel (H/F)",
+      "company": null,
+      "location": "Saint-Genis-Laval, Rhône",
+      "url": "https://fr.jooble.org/jdp/4363170677275672200",
+      "date_posted": "2026-11-06T00:00:00.0000000",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "électricité",
+        "automatisme",
+        "informatique industrielle"
+      ],
+      "responsibilities": [
+        "Vos Missions :"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 256,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "électricité",
+        "automatisme",
+        "informatique industrielle"
+      ],
+      "n_skills": 3
+    },
+    {
+      "id": "jooble_5431087690540711437",
+      "source": "jooble",
+      "title": "Stage Software Engineer - Paris - H/F/X",
+      "company": "LinkedIn Job Wrapping",
+      "location": "Paris 9e",
+      "url": "https://fr.jooble.org/jdp/5431087690540711437",
+      "date_posted": "2026-11-28T07:31:06.2369226+00:00",
+      "contract_type": "Temps plein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "software engineering",
+        "genie logiciel",
+        "informatique",
+        "développement web"
+      ],
+      "responsibilities": [
+        "rechercher son stage de fin d’études"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 266,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "software engineering",
+        "génie logiciel",
+        "informatique",
+        "développement web"
+      ],
+      "n_skills": 4
+    },
+    {
+      "id": "jooble_4676997686102120201",
+      "source": "jooble",
+      "title": "Développeur Junior - Stage Fin d'études (H/F)",
+      "company": "Sharp DX",
+      "location": "Paris",
+      "url": "https://fr.jooble.org/jdp/4676997686102120201",
+      "date_posted": "2026-11-04T00:00:00.0000000",
+      "contract_type": "Stage",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [],
+      "responsibilities": [
+        "monter en compétences",
+        "travailler avec différents langages",
+        "participer à la révolution digitale de la finance dans des projets innovants (ERP, IA, IoT)",
+        "rejoindre une équipe passionnée"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 279,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [],
+      "n_skills": 0
+    },
+    {
+      "id": "jooble_3258741339973615507",
+      "source": "jooble",
+      "title": "STAGE Développeur Python (H/F)",
+      "company": "ALTEN",
+      "location": "Cholet, Maine-et-Loire",
+      "url": "https://fr.jooble.org/jdp/3258741339973615507",
+      "date_posted": "2026-11-25T00:00:00.0000000",
+      "contract_type": null,
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "required_skills": [
+        "Informatique",
+        "Génie Logiciel",
+        "Systèmes d'Information"
+      ],
+      "responsibilities": [
+        "Rejoignez une équipe"
+      ],
+      "experience_required": "Formation : École d’ingénieur/Master 2",
+      "compensation_mentioned": null,
+      "extraction_error": false,
+      "empty_description": false,
+      "description_length": 254,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique",
+        "génie logiciel",
+        "Systèmes d'Information"
+      ],
+      "n_skills": 3
+    }
+  ],
+  "top_skill_gaps": [
+    {
+      "skill": "informatique",
+      "count": 11
+    },
+    {
+      "skill": "systèmes embarqués",
+      "count": 4
+    },
+    {
+      "skill": "génie logiciel",
+      "count": 4
+    },
+    {
+      "skill": "IA",
+      "count": 3
+    },
+    {
+      "skill": "informatique industrielle",
+      "count": 3
+    },
+    {
+      "skill": "développement web",
+      "count": 3
+    },
+    {
+      "skill": "script de vérification",
+      "count": 2
+    },
+    {
+      "skill": "intégration",
+      "count": 2
+    },
+    {
+      "skill": "full stack",
+      "count": 2
+    },
+    {
+      "skill": "NodeJS",
+      "count": 2
+    }
+  ],
+  "top_matched_skills": [
+    {
+      "skill": "Java",
+      "count": 7,
+      "level": 4
+    },
+    {
+      "skill": "Python",
+      "count": 5,
+      "level": 5
+    },
+    {
+      "skill": "Power BI",
+      "count": 3,
+      "level": 4
+    },
+    {
+      "skill": "Anglais",
+      "count": 3,
+      "level": 4
+    },
+    {
+      "skill": "Spring Boot",
+      "count": 2,
+      "level": 4
+    },
+    {
+      "skill": "SQL",
+      "count": 2,
+      "level": 4
+    },
+    {
+      "skill": "PyTorch",
+      "count": 1,
+      "level": 4
+    },
+    {
+      "skill": "React",
+      "count": 1,
+      "level": 3
+    },
+    {
+      "skill": "LLM",
+      "count": 1,
+      "level": 4
+    }
+  ],
+  "n_offers_with_compensation": 1,
+  "pipeline_health": {
+    "offers_per_source": {
+      "jooble": 87
+    },
+    "n_extraction_errors": 0,
+    "n_empty_description": 0,
+    "n_no_skill_extracted": 24
+  }
+}
